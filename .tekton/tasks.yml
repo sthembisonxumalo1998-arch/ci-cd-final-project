@@ -43,6 +43,7 @@ spec:
     - name: source
   params:
     - name: args
+      description: Arguments to pass to nose
       type: string
       default: "-v"
   steps:
